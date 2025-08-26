@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YOUTUBE GRID</title>
+
+         <style>
+
+        .conteiner {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        grid-template-rows: repeat(11, 1fr);
+        gap: 8px;
+        background-color: white;
+        max-width: 200%;
+        }
+        
+        .header {
+            grid-column: span 10 / span 10;
+            grid-column-start: 3;
+            grid-row-start: 1;
+            background-color: rgb(236, 179, 179);
+            width: auto;
+           
+        }
+
+        .nav {
+            grid-column: span 2 / span 2;
+            grid-row: span 11 / span 11;
+            grid-column-start: 1;
+            grid-row-start: 1;
+            background-color: rgb(216, 14, 14);
+            height: 100vh;
+           
+        }
+
+        .section {
+            grid-column: span 5 / span 5;
+            grid-row: span 3 / span 3;
+            grid-column-start: 3;
+            grid-row-start: 2;
+            background-color: rgb(236, 140, 140);
+            width: auto;
+            
+        }
+
+        .aside {
+            grid-column: span 5 / span 5;
+            grid-row: span 3 / span 3;
+            grid-column-start: 8;
+            grid-row-start: 2;
+            background-color: rgb(236, 140, 140);
+            height: auto;
+            
+        }
+
+        .section2 {
+            grid-column: span 10 / span 10;
+            grid-row: span 4 / span 4;
+            grid-column-start: 3;
+            grid-row-start: 5;
+            background-color: rgba(233, 119, 170, 0.737);
+            width: auto;
+        }
+
+        .section3 {
+            grid-column: span 10 / span 10;
+            grid-row: span 3 / span 3;
+            grid-column-start: 3;
+            grid-row-start: 9;
+            background-color: rgb(209, 120, 160);
+            width: auto;
+        }
+
+        /*incorporoel mediaquerie de resolucion 1314 px */ 
+        @media ( min-width: 1124px) and ( max-width: 1314px) {
+         
+        .header {
+            grid-column: span 11 / span 11;
+            grid-column-start: 2;
+            grid-row-start: 1;
+            background-color: rgb(236, 179, 179);
+            width: auto;
+          
+        }
+
+        .nav {
+            grid-column: span 1 / span 1;
+            grid-row: span 11 / span 11;
+            grid-column-start: 1;
+            grid-row-start: 1;
+            background-color: rgb(216, 14, 14);
+            height: 100vh;
+            
+           
+        }
+
+        .section {
+            grid-column: span 6 / span 6;
+            grid-row: span 3 / span 3;
+            grid-column-start: 2;
+            grid-row-start: 2;
+            background-color: rgb(236, 140, 140);
+            width: auto;
+            
+        }
+
+        .aside {
+            grid-column: span 5 / span 5;
+            grid-row: span 3 / span 3;
+            grid-column-start: 8;
+            grid-row-start: 2;
+            background-color: rgb(236, 140, 140);
+            width: auto;
+            
+        }
+
+        .section2 {
+            grid-column: span 11 / span 11;
+            grid-row: span 4 / span 4;
+            grid-column-start: 2;
+            grid-row-start: 5;
+            background-color: rgba(233, 119, 170, 0.737);
+            width: auto;
+        }
+
+        .section3 {
+            grid-column: span 11 / span 11;
+            grid-row: span 3 / span 3;
+            grid-column-start: 2;
+            grid-row-start: 9;
+            background-color: rgb(209, 120, 160);
+            width: auto;
+        }
+
+        }
+
+        /*incorporo el mediaquerie de resolucion 1123 px */ 
+        @media ( min-width: 792px) and ( max-width: 1123px) {
+
+        .header {
+            grid-column: span 11 / span 11;
+            grid-column-start: 2;
+            grid-row-start: 1;
+            background-color: rgb(236, 179, 179);
+            width: auto;
+          
+        }
+
+        .nav {
+            grid-column: span 1 / span 1;
+            grid-row: span 11 / span 11;
+            grid-column-start: 1;
+            grid-row-start: 1;
+            background-color: rgb(216, 14, 14);
+            height: 100vh;
+            
+           
+        }
+
+        .section {
+            grid-column: span 6 / span 6;
+            grid-row: span 4 / span 4;
+            grid-column-start: 2;
+            grid-row-start: 2;
+            background-color: rgb(236, 140, 140);
+            width: auto;
+            
+        }
+
+        .aside {
+            grid-column: span 5 / span 5;
+            grid-row: span 4 / span 4;
+            grid-column-start: 8;
+            grid-row-start: 2;
+            background-color: rgb(236, 140, 140);
+            width: auto;
+            
+        }
+
+        .section2 {
+            grid-column: span 11 / span 11;
+            grid-row: span 5 / span 5;
+            grid-column-start: 2;
+            grid-row-start: 6;
+            background-color: rgba(233, 119, 170, 0.737);
+            width: auto;
+        }
+
+        .section3 {
+            grid-column: span 11 / span 11;
+            grid-row: span 1 / span 1;
+            grid-column-start: 2;
+            grid-row-start: 11;
+            background-color: rgb(209, 120, 160);
+            width: auto;
+        }
+        }
+
+         /*incorporo el mediaquerie de resolucion 791 px */ 
+        @media ( min-width: 704px) and ( max-width: 791px) {
+
+        .header {
+            grid-column: span 12 / span 12;
+            grid-column-start: 1;
+            grid-row-start: 1;
+            background-color: rgb(236, 179, 179);
+            width: auto;
+        }
+
+        .nav {
+            display: none;
+           
+        }
+
+        .section {
+            grid-column: span 6 / span 6;
+            grid-row: span 3 / span 3;
+            grid-column-start: 1;
+            grid-row-start: 2;
+            background-color: rgb(236, 140, 140);
+            height: 50vh;
+            width: auto;
+            
+        }
+
+        .aside {
+            grid-column: span 6 / span 6;
+            grid-row: span 3 / span 3;
+            grid-column-start: 7;
+            grid-row-start: 2;
+            background-color: rgb(236, 140, 140);
+            height: 50vh;
+            
+        }
+
+        .section2 {
+            grid-column: span 12 / span 12;
+            grid-row: span 4 / span 4;
+            grid-column-start: 1;
+            grid-row-start: 5;
+            background-color: rgba(233, 119, 170, 0.737);
+            width: auto;
+        }
+
+        .section3 {
+            grid-column: span 12 / span 12;
+            grid-row: span 3 / span 3;
+            grid-column-start: 1;
+            grid-row-start: 9;
+            background-color: rgb(209, 120, 160);
+            width: auto;
+        }
+        }
+
+        /*incorporo el mediaquerie de resolucion 703 px */ 
+        @media ( min-width: 100px) and ( max-width: 703px) {
+
+        .header {
+            grid-column: span 12 / span 12;
+            grid-column-start: 1;
+            grid-row-start: 1;
+            background-color: rgb(236, 179, 179);
+            width: auto;
+        
+
+          
+        }
+
+        .nav {
+            display: none;
+        
+        }
+
+        .section {
+            grid-column: span 12 / span 12;
+            grid-row: span 3 / span 3;
+            grid-column-start: 1;
+            grid-row-start: 2;
+            background-color: rgb(236, 140, 140);
+            height: 33vh;
+            width: auto;
+
+            
+        }
+
+        .aside {
+            grid-column: span 12 / span 12;
+            grid-row: span 3 / span 3;
+            grid-column-start: 1;
+            grid-row-start: 5;
+            background-color: rgb(236, 140, 140);
+            width: auto;
+            height: 33vh;
+
+            
+        }
+
+        .section2 {
+            grid-column: span 12 / span 12;
+            grid-row: span 4 / span 4;
+            grid-column-start: 1;
+            grid-row-start: 8;
+            background-color: rgba(233, 119, 170, 0.737);
+            width: auto;
+
+        }
+
+        .section3 {
+            display: none;
+            
+        }
+        }
+
+        </style>
+</head>
+<body>
+
+    <div class="conteiner">
+
+        <header class="header ">Buscar</header >
+
+        <nav class="nav">Inicio</nav>
+
+        <section class="section">Videos</section>
+        
+        <aside class="aside">Videos</aside>
+
+        <section2 class="section2">Shorts</section2>
+        
+        <section3 class="section3">Videos</section3>
+    </div>
+    
+</body>
+    
+    
+</html>
